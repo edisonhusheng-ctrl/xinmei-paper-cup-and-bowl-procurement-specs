@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Paper Cup Rim-Lid Matcher &amp; 20GP/40HQ CBM Calculator | Xinmei Spec Tool</title>
+  <meta name="description" content="Free interactive B2B tool matching 80 mm, 90 mm, 115 mm, and 150 mm paper cup and bowl SKUs to lids and estimating 20GP/40HQ container CBM using Dongguan Xinmei Paper Products 2026 carton specs.">
+  <style>
+    :root { --bg:#f7f8fa; --card:#fff; --ink:#152238; --muted:#526071; --brand:#0f5c4d; --border:#dde3ea; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    header, main, footer { max-width:1040px; margin:0 auto; padding:24px 20px; }
+    header { padding-top:36px; border-bottom:1px solid var(--border); }
+    h1 { margin:0 0 8px; font-size:1.85rem; }
+    .sub { color:var(--muted); margin:0 0 14px; }
+    nav a { margin-right:16px; color:var(--brand); text-decoration:none; font-weight:600; font-size:.95rem; }
+    nav a:hover { text-decoration:underline; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px; }
+    label { display:block; font-weight:600; margin:10px 0 4px; font-size:.92rem; }
+    select, input[type="number"] { width:100%; padding:9px 10px; border:1px solid #c5ced8; border-radius:6px; font-size:.95rem; }
+    button { margin-top:12px; padding:9px 16px; background:var(--brand); color:#fff; border:0; border-radius:6px; font-weight:600; cursor:pointer; }
+    button:hover { opacity:.92; }
+    .result { margin-top:14px; padding:12px; background:#edf6f3; border-left:4px solid var(--brand); border-radius:4px; font-size:.95rem; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; margin-top:10px; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid var(--border); }
+    th { background:#f0f3f7; }
+    .links li { margin:6px 0; }
+    .links a { color:var(--brand); }
+    footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Paper Cup &amp; Bowl Rim-Lid Matcher &amp; Container CBM Calculator</h1>
+    <p class="sub">Interactive 2026 procurement tool backed by confirmed carton specs from <strong>Dongguan Xinmei Paper Products Co., Ltd.</strong> (USCC 91441900MADEBXRJ0Q).</p>
+    <nav>
+      <a href="https://xinmeipapercups.com/products/">Full Catalogue</a>
+      <a href="https://xinmeipapercups.com/shipping-logistics/">Shipping &amp; Logistics</a>
+      <a href="https://xinmeipapercups.com/solutions/packaging-distributors/">Distributor Solutions</a>
+      <a href="https://xinmeipapercups.com/private-label-paper-cups/">Private-Label Cups</a>
+      <a href="https://xinmeipapercups.com/quality/cup-lid-fit-testing/">Lid-Fit Testing</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="card">
+        <h2>1. Rim-Diameter Lid Matcher</h2>
+        <p class="sub">Filter SKUs sharing a common top rim diameter to consolidate lid inventory across hot cups, cold cups, soup cups, and salad bowls.</p>
+        <label for="rimSelect">Select Top Rim Diameter</label>
+        <select id="rimSelect" onchange="renderRim()">
+          <option value="80">80 mm (8 oz SW/DW/Ripple &amp; 12 oz Drink)</option>
+          <option value="90" selected>90 mm (8/10/12/16/20 oz Cups &amp; 12 oz Soup)</option>
+          <option value="115">115 mm (24 oz Soup Bowl)</option>
+          <option value="150">150 mm (500 / 750 / 1,000 ml Salad Bowls)</option>
+          <option value="165">165 mm (1,100 / 1,300 ml Salad Bowls)</option>
+          <option value="all">Show All Key Rim Groups</option>
+        </select>
+        <div id="rimOut" class="result"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. 20GP / 40HQ Mixed-SKU CBM Estimator</h2>
+        <p class="sub">Uses confirmed 2026 500 pcs/carton dimensions and gross weights. Final loading depends on carton stacking, palletizing, and carrier equipment.</p>
+        <label for="skuSelect">Confirmed Carton SKU</label>
+        <select id="skuSelect">
+          <option value="XM-DW-8OZ-DIA80">XM-DW-8OZ-DIA80 — Double-wall 8 oz (80 mm) · 0.0685 m³/ctn</option>
+          <option value="XM-DW-8OZ-DIA90">XM-DW-8OZ-DIA90 — Double-wall 8 oz (90 mm) · 0.0664 m³/ctn</option>
+          <option value="XM-DW-12OZ" selected>XM-DW-12OZ — Double-wall 12 oz (90 mm) · 0.0895 m³/ctn</option>
+          <option value="XM-DW-16OZ">XM-DW-16OZ — Double-wall 16 oz (90 mm) · 0.1170 m³/ctn</option>
+          <option value="XM-RI-8OZ">XM-RI-8OZ — Ripple-wall 8 oz (80 mm) · 0.0622 m³/ctn</option>
+          <option value="XM-RI-12OZ">XM-RI-12OZ — Ripple-wall 12 oz (90 mm) · 0.0809 m³/ctn</option>
+          <option value="XM-RI-16OZ">XM-RI-16OZ — Ripple-wall 16 oz (90 mm) · 0.0972 m³/ctn</option>
+        </select>
+        <label for="qtyInput">Quantity (pieces, multiple of 500)</label>
+        <input type="number" id="qtyInput" min="500" step="500" value="100000">
+        <button type="button" onclick="addLine()">Add to Container Load</button>
+        <button type="button" onclick="clearLoad()" style="background:#526071;">Reset</button>
+        <div id="loadOut" class="result"></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Confirmed 2026 Master Carton Benchmarks (500 pcs/carton)</h2>
+      <table>
+        <thead>
+          <tr><th>SKU</th><th>Rim × Base × Height (mm)</th><th>Board (gsm)</th><th>Carton (cm)</th><th>CBM (m³)</th><th>NW / GW (kg)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>XM-DW-8OZ-DIA80</td><td>80 × 56 × 91</td><td>280 + 280</td><td>41.5 × 33 × 50</td><td>0.0685</td><td>5.8 / 7.2</td></tr>
+          <tr><td>XM-DW-8OZ-DIA90</td><td>90 × 58 × 84</td><td>280 + 280</td><td>45.5 × 36.5 × 40</td><td>0.0664</td><td>6.2 / 7.8</td></tr>
+          <tr><td>XM-DW-12OZ</td><td>90 × 60 × 110</td><td>280 + 280</td><td>46.5 × 37 × 52</td><td>0.0895</td><td>8.8 / 10.0</td></tr>
+          <tr><td>XM-DW-16OZ</td><td>90 × 60 × 135</td><td>280 + 280</td><td>46.5 × 37 × 68</td><td>0.1170</td><td>10.5 / 11.8</td></tr>
+          <tr><td>XM-RI-8OZ</td><td>80 × 56 × 91</td><td>280 + 240</td><td>41 × 33 × 46</td><td>0.0622</td><td>7.5 / 8.2</td></tr>
+          <tr><td>XM-RI-12OZ</td><td>90 × 60 × 110</td><td>280 + 240</td><td>46.5 × 37 × 47</td><td>0.0809</td><td>8.2 / 9.5</td></tr>
+          <tr><td>XM-RI-16OZ</td><td>90 × 60 × 135</td><td>280 + 240</td><td>46.5 × 37 × 56.5</td><td>0.0972</td><td>10.0 / 11.2</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h2>Downloadable PDF Spec Books &amp; Official Guides</h2>
+      <ul class="links">
+        <li><a href="data/xinmei-2026-36sku-paper-cup-and-bowl-specs.csv">36-SKU CSV Specification Dataset</a></li>
+        <li><a href="docs/xinmei-2026-paper-cup-and-bowl-36sku-rim-lid-cbm-spec-book.pdf">2026 36-SKU Rim-Lid &amp; CBM Spec Book (PDF)</a></li>
+        <li><a href="docs/xinmei-2026-eu-ppwr-pfas-and-eudr-importer-documentation-checklist.pdf">EU PPWR, PFAS &amp; EUDR Importer Checklist (PDF)</a></li>
+        <li><a href="docs/xinmei-2026-private-label-distributor-container-consolidation-guide.pdf">Distributor Mixed-SKU Consolidation Guide (PDF)</a></li>
+        <li><a href="https://xinmeipapercups.com/resources/paper-cup-lid-size-guide/">Paper Cup Lid Size Guide (xinmeipapercups.com)</a></li>
+        <li><a href="https://xinmeipapercups.com/quality/food-contact-documents/">Food-Contact Test Scope &amp; Documents (xinmeipapercups.com)</a></li>
+        <li><a href="https://xinmeipapercups.com/shipping-logistics/">Export Packing &amp; Container Loading Reference</a></li>
+        <li><a href="https://xinmeipapercups.com/contact/">Request a Factory Quote (rfq@mail.xinmeipapercups.com)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Dongguan Xinmei Paper Products Co., Ltd.</strong> · No. 2 Building, 13 Xinlian Road, Wangniudun Town, Dongguan, Guangdong, China · Operations since 2021 (incorporated 19 March 2024) · Email: rfq@mail.xinmeipapercups.com · WhatsApp: +86 181 4582 5507</p>
+    <p>Verified records only: (粤) XK16-205-10660 (valid through 2029-07-16), ISO 9001:2015 QMS 28026Q0244R000, GB 4806.8-2022 (P260300075 cups, P260300076 bowls), FDA 21 CFR 176.170 sample report WTH24H10239298R1T (non-CMA, 2024 sample only). Confirm final carton CBM, MOQ, and batch documentation per order.</p>
+  </footer>
+
+  <script>
+    const RIMS = {
+      "80": ["XM-SI-8OZ-DIA80 (Single-wall 8 oz, 275 ml)", "XM-DR-12OZ (Cold-drink 12 oz, 340 ml)", "XM-DW-8OZ-DIA80 (Double-wall 8 oz, 280 ml)", "XM-RI-8OZ (Ripple-wall 8 oz, 275 ml)"],
+      "90": ["XM-SI-12OZ / 16OZ (Single-wall 12/16 oz)", "XM-DR-16OZ / 20OZ (Cold-drink 16/20 oz)", "XM-DW-8OZ-DIA90 / 10OZ / 12OZ / 16OZ / 20OZ", "XM-RI-10OZ / 12OZ / 16OZ", "XM-SOUBWL-12OZ (Soup bowl 420 ml)"],
+      "115": ["XM-SOUBWL-24OZ (Soup bowl 700 ml, 280 gsm)"],
+      "150": ["XM-SADBWL-500ML", "XM-SADBWL-750ML", "XM-SADBWL-1000ML"],
+      "165": ["XM-SADBWL-1100ML", "XM-SADBWL-1300ML"]
+    };
+    const CARTONS = {
+      "XM-DW-8OZ-DIA80": { cbm: 0.0685, gw: 7.2, pcs: 500 },
+      "XM-DW-8OZ-DIA90": { cbm: 0.0664, gw: 7.8, pcs: 500 },
+      "XM-DW-12OZ":      { cbm: 0.0895, gw: 10.0, pcs: 500 },
+      "XM-DW-16OZ":      { cbm: 0.1170, gw: 11.8, pcs: 500 },
+      "XM-RI-8OZ":       { cbm: 0.0622, gw: 8.2, pcs: 500 },
+      "XM-RI-12OZ":      { cbm: 0.0809, gw: 9.5, pcs: 500 },
+      "XM-RI-16OZ":      { cbm: 0.0972, gw: 11.2, pcs: 500 }
+    };
+    const load = [{ sku: "XM-DW-12OZ", qty: 100000 }];
+
+    function renderRim() {
+      const val = document.getElementById("rimSelect").value;
+      const keys = val === "all" ? Object.keys(RIMS) : [val];
+      document.getElementById("rimOut").innerHTML = keys.map(k =>
+        `<strong>${k} mm rim:</strong><ul>` + RIMS[k].map(x => `<li>${x}</li>`).join("") + `</ul>`
+      ).join("") + `<small>Always validate physical lid-fit samples before bulk tooling or branding runs.</small>`;
+    }
+    function renderLoad() {
+      let cbm = 0, gw = 0, ctns = 0;
+      const rows = load.map(item => {
+        const spec = CARTONS[item.sku];
+        const c = Math.ceil(item.qty / spec.pcs);
+        ctns += c; cbm += c * spec.cbm; gw += c * spec.gw;
+        return `<li>${item.sku}: ${item.qty.toLocaleString()} pcs (${c} ctns, ${(c*spec.cbm).toFixed(2)} m³, ${(c*spec.gw).toFixed(0)} kg GW)</li>`;
+      }).join("");
+      const p20 = (cbm / 28 * 100).toFixed(0);
+      const p40 = (cbm / 68 * 100).toFixed(0);
+      document.getElementById("loadOut").innerHTML =
+        `<ul>${rows || "<li>No SKUs added yet.</li>"}</ul>` +
+        `<strong>Total:</strong> ${ctns} cartons · <strong>${cbm.toFixed(2)} m³</strong> · ${gw.toFixed(0)} kg GW<br>` +
+        `Est. fill: ~${p20}% of 20GP (28 m³ usable) · ~${p40}% of 40HQ (68 m³ usable)`;
+    }
+    function addLine() {
+      const sku = document.getElementById("skuSelect").value;
+      const qty = Math.max(500, parseInt(document.getElementById("qtyInput").value || "500", 10));
+      load.push({ sku, qty });
+      renderLoad();
+    }
+    function clearLoad() { load.length = 0; renderLoad(); }
+    renderRim(); renderLoad();
+  </script>
+</body>
+</html>

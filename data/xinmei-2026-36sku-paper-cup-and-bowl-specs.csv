@@ -1,0 +1,37 @@
+family,sku_code,dimensions_mm_top_bot_height,capacity,board_gsm,pcs_per_bag,pcs_per_carton_2026,carton_cm_and_cbm,nw_gw_kg,source_url
+Single-wall,XM-SI-2.5OZ,49 x 34 x 51,40 ml,160 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-4OZ,62 x 43 x 60,100 ml,190 gsm,100,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-6OZ,70 x 52 x 71,170 ml,210 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-7OZ,70 x 52 x 75,190 ml,210 gsm,40,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-8OZ-DIA70,70 x 52 x 82,220 ml,210 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-8OZ-DIA80,80 x 56 x 91,275 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-9OZ,74 x 52 x 88,245 ml,210 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-12OZ,90 x 58 x 110,400 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Single-wall,XM-SI-16OZ,90 x 60 x 135,500 ml,280 gsm,25,,,,https://xinmeipapercups.com/paper-cups/single-wall/
+Drink cups,XM-DR-12OZ,80 x 51 x 110,340 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-cups/cold-drink/
+Drink cups,XM-DR-16OZ,90 x 60 x 132,420 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-cups/cold-drink/
+Drink cups,XM-DR-20OZ,90 x 60 x 160,670 ml,300 gsm,50,,,,https://xinmeipapercups.com/paper-cups/cold-drink/
+Double-wall,XM-DW-8OZ-DIA80,80 x 56 x 91,280 ml,280 + 280 gsm,25,500,41.5 x 33 x 50 (0.0685 m3),5.8 / 7.2 kg,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-8OZ-DIA90,90 x 58 x 84,300 ml,280 + 280 gsm,25,500,45.5 x 36.5 x 40 (0.0664 m3),6.2 / 7.8 kg,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-10OZ,90 x 58 x 100,360 ml,280 + 280 gsm,50,,,,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-12OZ,90 x 60 x 110,400 ml,280 + 280 gsm,25,500,46.5 x 37 x 52 (0.0895 m3),8.8 / 10.0 kg,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-16OZ,90 x 60 x 135,500 ml,280 + 280 gsm,25,500,46.5 x 37 x 68 (0.1170 m3),10.5 / 11.8 kg,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-20OZ,90 x 62 x 160,600 ml,300 + 300 gsm,20,,,,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-22OZ,89 x 62 x 167,660 ml,300 + 300 gsm,20,,,,https://xinmeipapercups.com/paper-cups/double-wall/
+Double-wall,XM-DW-24OZ,89 x 62 x 180,700 ml,300 + 300 gsm,20,,,,https://xinmeipapercups.com/paper-cups/double-wall/
+Ripple-wall,XM-RI-8OZ,80 x 56 x 91,275 ml,280 + 240 gsm,25,500,41 x 33 x 46 (0.0622 m3),7.5 / 8.2 kg,https://xinmeipapercups.com/paper-cups/ripple-wall/
+Ripple-wall,XM-RI-10OZ,90 x 58 x 100,360 ml,280 + 240 gsm,25,,,,https://xinmeipapercups.com/paper-cups/ripple-wall/
+Ripple-wall,XM-RI-12OZ,90 x 60 x 110,400 ml,280 + 240 gsm,25,500,46.5 x 37 x 47 (0.0809 m3),8.2 / 9.5 kg,https://xinmeipapercups.com/paper-cups/ripple-wall/
+Ripple-wall,XM-RI-16OZ,90 x 60 x 135,500 ml,280 + 240 gsm,25,500,46.5 x 37 x 56.5 (0.0972 m3),10.0 / 11.2 kg,https://xinmeipapercups.com/paper-cups/ripple-wall/
+Salad bowls,XM-SADBWL-500ML,150 x 128 x 47,500 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-750ML,150 x 128 x 60,750 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-900ML,180 x 160 x 50,900 ml,300 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-1000ML,150 x 128 x 75,"1,000 ml",280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-1100ML,165 x 144 x 65,"1,100 ml",280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-1300ML,165 x 144 x 75,"1,300 ml",280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Salad bowls,XM-SADBWL-1500ML,183 x 163 x 63,"1,500 ml",300 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Soup bowls,XM-SOUBWL-8OZ,88 x 68 x 60,300 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Soup bowls,XM-SOUBWL-12OZ,90 x 68 x 72,420 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Soup bowls,XM-SOUBWL-16OZ,100 x 78 x 80,520 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Soup bowls,XM-SOUBWL-24OZ,115 x 92 x 83,700 ml,280 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
+Soup bowls,XM-SOUBWL-26OZ,120 x 96 x 80,800 ml,300 gsm,50,,,,https://xinmeipapercups.com/paper-bowls/
